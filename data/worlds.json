@@ -480,6 +480,67 @@
           "catch": "抗え、全ての絶望に"
         }
       ]
+    },
+    {
+      "id": "nexia",
+      "address": "1086",
+      "name": "ネクシア",
+      "reading": "Nexia",
+      "eyebrow": "City Setting",
+      "description": "1086番地「エリシオン」の中で最も大きい最大級の都市",
+      "tags": [
+        "人間"
+      ],
+      "blocks": [
+        {
+          "type": "stats",
+          "title": "基本設定",
+          "rows": [
+            [
+              "舞台・時代",
+              ""
+            ],
+            [
+              "技術水準",
+              ""
+            ],
+            [
+              "主な種族",
+              ""
+            ],
+            [
+              "都市の規模",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "都市の概要",
+          "body": ""
+        },
+        {
+          "type": "cards",
+          "title": "主な勢力・組織",
+          "items": []
+        },
+        {
+          "type": "text",
+          "title": "補足設定",
+          "body": ""
+        },
+        {
+          "type": "characters",
+          "title": "登場キャラクター"
+        },
+        {
+          "type": "gallery",
+          "title": "画像資料集",
+          "items": []
+        }
+      ],
+      "catch": "エリシオン内、最大級の都市",
+      "characters": []
     }
   ],
   "all_tags": [
